@@ -55,7 +55,7 @@ The main workflow uses the two datasets below. The repository does not record th
 | Property | Details |
 |---|---|
 | File | [`data/rainfall_area-wt_sd_1901-2015.csv`](data/rainfall_area-wt_sd_1901-2015.csv) |
-| Source / download link | Not documented in the project files. |
+   | Source / download link | [https://data.gov.in/catalog/rainfall-india] |
 | Source dataset size | 4,116 rows × 19 columns |
 | Time period | Calendar years 1901–2015 (115 year labels overall; not every subdivision has every year). |
 | Geographic coverage | 36 meteorological `SUBDIVISION` labels. |
@@ -74,7 +74,7 @@ The main workflow uses the two datasets below. The repository does not record th
 | Property | Details |
 |---|---|
 | File | [`data/district_apy.csv`](data/district_apy.csv) |
-| Source / download link | Not documented in the project files. |
+| Source / download link |https://indianstatistics.org/agriapy.html? |
 | Source dataset size | 177,600 rows × 10 columns |
 | Time period | 14 valid crop-year labels from 1998–99 through 2011–12, plus non-standard `Year = 0` records in the source. |
 | Geographic coverage | 33 state labels and 643 distinct district labels in the source. |
@@ -117,7 +117,6 @@ DEV_AAT/
 ├── data/
 │   ├── district_apy.csv
 │   ├── rainfall_area-wt_sd_1901-2015.csv
-│   └── rainfall_districtwise_daily_imd.csv     # Not used by the documented Step 2–7 workflow
 ├── outputs/
 │   ├── analysis_ready/
 │   │   ├── agriculture_analysis_ready.csv
@@ -128,7 +127,7 @@ DEV_AAT/
 │       ├── rainfall_cleaned_candidate_9106d413805a40a1b7a9988cafc011af.csv
 │       ├── rainfall_cleaned_candidate_d71ad1f68a75468e9988eb1a84f6a459.csv
 │       └── rainfall_districtwise_daily_imd_cleaned.csv
-├── eda.ipynb
+├── step1.ipynb
 ├── step2_dataset_understanding.ipynb
 ├── step3_data_quality_cleaning.ipynb
 ├── step4_dataset_compatibility_preparation.ipynb
@@ -272,13 +271,7 @@ This EDA describes historical rainfall patterns and selected agricultural record
 
 Because rainfall and agriculture differ in geography and time definitions, and because a verified geographic crosswalk and crop calendar are unavailable, the project does not estimate a rainfall-production or rainfall-yield relationship. Its main contribution is a separate-dataset descriptive baseline and a clear statement of the data needed for a defensible future comparison.
 
-## Contributors
 
-| Name | Role / contribution |
-|---|---|
-| `[Team member name]` | `[Role or contribution]` |
-
-Replace the placeholder with the project team members and their contributions.
 
 ## References
 
