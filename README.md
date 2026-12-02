@@ -48,8 +48,7 @@ The project examines what each dataset can support on its own and documents the 
 
 ## Datasets Used
 
-The main workflow uses the two datasets below. The repository does not record their original publisher or download URLs; these are left unverified rather than inferred from filenames.
-
+The main workflow uses the two datasets below. 
 ### 1. Historical rainfall
 
 | Property | Details |
@@ -89,7 +88,6 @@ The main workflow uses the two datasets below. The repository does not record th
 | `Crop`, `Season` | Crop and source season/category labels. The prepared subset retains `Autumn`, `Kharif`, `Rabi`, `Summer`, `Total`, `Whole year`, and `Winter`. |
 | `Area`, `Production`, `Yield` | Supplied agricultural measures; values are used as recorded and units are undocumented. |
 
-The project also contains [`data/rainfall_districtwise_daily_imd.csv`](data/rainfall_districtwise_daily_imd.csv) and a cleaned copy under `outputs/cleaned/`. They are **not inputs to the documented Step 2–7 analysis** or the consolidated findings. Their provenance is not documented in the project.
 
 ## Technologies and Libraries
 
@@ -126,8 +124,6 @@ DEV_AAT/
 │       ├── rainfall_cleaned.csv
 │       ├── rainfall_cleaned_candidate_9106d413805a40a1b7a9988cafc011af.csv
 │       ├── rainfall_cleaned_candidate_d71ad1f68a75468e9988eb1a84f6a459.csv
-│       └── rainfall_districtwise_daily_imd_cleaned.csv
-├── step1.ipynb
 ├── step2_dataset_understanding.ipynb
 ├── step3_data_quality_cleaning.ipynb
 ├── step4_dataset_compatibility_preparation.ipynb
